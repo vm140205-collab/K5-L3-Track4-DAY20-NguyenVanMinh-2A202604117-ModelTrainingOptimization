@@ -1,0 +1,19 @@
+{
+  "args": {
+    "seed": 0,
+    "config": "translate",
+    "epochs": 20,
+    "batch": 64,
+    "optimizer": "SGD",
+    "momentum": 0.0,
+    "initial_lr": 0.08,
+    "schedule": "constant",
+    "translation_pixels": 2
+  },
+  "device": "cpu",
+  "torch": "2.6.0+cpu",
+  "seconds": 1.8809526659999847,
+  "train_n": 1934,
+  "val_n": 946,
+  "best_epoch": 18
+}

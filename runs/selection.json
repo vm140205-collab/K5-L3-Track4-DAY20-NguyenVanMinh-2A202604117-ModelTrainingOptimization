@@ -1,0 +1,6 @@
+{
+  "config": "momentum",
+  "run": "momentum_s0",
+  "epoch": 11,
+  "rule": "Highest seed-0 val accuracy among techniques; macro-F1 tiebreak; final seed fixed at 0."
+}

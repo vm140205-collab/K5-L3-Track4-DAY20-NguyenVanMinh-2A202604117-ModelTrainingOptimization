@@ -17,6 +17,7 @@
 !/runs/val_bars.png
 !/runs/compare_*.json
 !/runs/TEST_LOG.txt
+!/runs/selection.json
 /runs/**/weights/
 /runs/_val/
 *.pt

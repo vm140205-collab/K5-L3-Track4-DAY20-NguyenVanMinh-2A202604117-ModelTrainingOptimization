@@ -1,5 +1,7 @@
 # Lab N20 · Train tốt hơn, chứng minh trung thực
 
+**Bài làm:** [Báo cáo Optdigits của Nguyễn Văn Minh](REPORT.md) · [Log và số đo](runs/) · [Mã thí nghiệm](tools/digits_lab.py).
+
 Chọn một model nhỏ và một bộ dữ liệu. Thử **ít nhất 3 kỹ thuật training** rồi so sánh công bằng trên val
 để xem kỹ thuật nào cải thiện kết quả và mức cải thiện ổn định đến đâu.
 
